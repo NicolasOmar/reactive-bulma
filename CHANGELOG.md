@@ -1,3 +1,11 @@
+## [5.1.33](https://github.com/NicolasOmar/reactive-bulma/compare/v5.1.32...v5.1.33) (2026-12-14)
+
+### Bug Fixes
+
+* upadte major versions and npm audit ([884f220](https://github.com/NicolasOmar/reactive-bulma/commit/884f220d03c312138e09f0bbb2049f2e85af8d44))
+* upadte minor versions ([920277b](https://github.com/NicolasOmar/reactive-bulma/commit/920277b44b17a233ec849dfebeb9810d38f27b67))
+* upadte storybook and minor versions ([03fd692](https://github.com/NicolasOmar/reactive-bulma/commit/03fd6927437a487f9dcd5f5f1075b28dec1a1d2e))
+
 ## [5.1.32](https://github.com/NicolasOmar/reactive-bulma/compare/v5.1.31...v5.1.32) (2026-11-17)
 
 
