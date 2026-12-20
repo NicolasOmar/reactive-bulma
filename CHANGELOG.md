@@ -1,3 +1,10 @@
+## [5.1.34](https://github.com/NicolasOmar/reactive-bulma/compare/v5.1.33...v5.1.34) (2026-12-20)
+
+### Bug Fixes
+
+* minor updates added ([5fa0120](https://github.com/NicolasOmar/reactive-bulma/commit/5fa0120b54887b8b5ce4b7c014282b7b645494cc))
+* patch updates added ([ca99bdf](https://github.com/NicolasOmar/reactive-bulma/commit/ca99bdf570b5f4495503a60659f0d9169ae20337))
+
 ## [5.1.33](https://github.com/NicolasOmar/reactive-bulma/compare/v5.1.32...v5.1.33) (2026-12-14)
 
 ### Bug Fixes
